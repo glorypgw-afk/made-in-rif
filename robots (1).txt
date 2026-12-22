@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glorypgw-afk.github.io/made-in-rif/sitemap.xml
